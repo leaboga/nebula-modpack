@@ -1,0 +1,21 @@
+{
+    "version":  "2.8.2",
+    "label":  "v2.8.2 (18/12 14:46)",
+    "minecraftVersion":  "1.21.1",
+    "modloader":  "neoforge",
+    "modloaderVersion":  "21.1.268",
+    "serverIP":  "pepaserver.duckdns.org",
+    "serverPort":  25565,
+    "serverModsCount":  0,
+    "clientModsCount":  0,
+    "jvmArgs":  [
+                    "-XX:+UseZGC",
+                    "-XX:+ZGenerational",
+                    "-XX:+ZUncommit",
+                    "-XX:+UseStringDeduplication",
+                    "-XX:+OptimizeStringConcat"
+                ],
+    "mods":  [
+
+             ]
+}
