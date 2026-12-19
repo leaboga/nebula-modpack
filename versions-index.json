@@ -1,6 +1,11 @@
 {
-    "latestVersion":  "2.8.2",
+    "latestVersion":  "2.8.3",
     "availableVersions":  [
+                              {
+                                  "version":  "2.8.3",
+                                  "label":  "v2.8.3 (18/12 21:32)",
+                                  "manifestUrl":  "https://raw.githubusercontent.com/leaboga/nebula-modpack/main/versions/2.8.3/manifest.json"
+                              },
                               {
                                   "version":  "2.8.2",
                                   "label":  "v2.8.2 (18/12 14:46)",

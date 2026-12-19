@@ -1,0 +1,1469 @@
+{
+    "version":  "2.8.3",
+    "label":  "v2.8.3 (18/12 21:32)",
+    "minecraftVersion":  "1.21.1",
+    "modloader":  "neoforge",
+    "modloaderVersion":  "21.1.268",
+    "serverIP":  "pepaserver.duckdns.org",
+    "serverPort":  25565,
+    "serverModsCount":  174,
+    "clientModsCount":  33,
+    "jvmArgs":  [
+                    "-XX:+UseZGC",
+                    "-XX:+ZGenerational",
+                    "-XX:+ZUncommit",
+                    "-XX:+UseStringDeduplication",
+                    "-XX:+OptimizeStringConcat"
+                ],
+    "mods":  [
+                 {
+                     "name":  "AchievementOptimizer-neoforge-1.21.1-2.1.0",
+                     "filename":  "AchievementOptimizer-neoforge-1.21.1-2.1.0.jar",
+                     "md5":  "a51dacb919ef4c94cb105de0f7d563c0",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/AchievementOptimizer-neoforge-1.21.1-2.1.0.jar"
+                 },
+                 {
+                     "name":  "aero_cam_sync-1.4.0",
+                     "filename":  "aero_cam_sync-1.4.0.jar",
+                     "md5":  "61876ce454dd2b31b904ea176d13eed1",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.6.0-1841/aero_cam_sync-1.4.0.jar"
+                 },
+                 {
+                     "name":  "AI-Improvements-1.21-0.5.3",
+                     "filename":  "AI-Improvements-1.21-0.5.3.jar",
+                     "md5":  "fd80ae9f154ac230e60fb138f9b5453f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.5-1121/AI-Improvements-1.21-0.5.3.jar"
+                 },
+                 {
+                     "name":  "alltheleaks-1.1.16-1.21.1-neoforge",
+                     "filename":  "alltheleaks-1.1.16-1.21.1-neoforge.jar",
+                     "md5":  "cca11f0a0cdf1bc25f92148a39b8d4db",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/alltheleaks-1.1.16-1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "almanac-neoforge-1.21.1-1.26.11.1",
+                     "filename":  "almanac-neoforge-1.21.1-1.26.11.1.jar",
+                     "md5":  "90be271f4d43e39dcc1c98c9330cec3a",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/almanac-neoforge-1.21.1-1.26.11.1.jar"
+                 },
+                 {
+                     "name":  "ambush-1.1.9",
+                     "filename":  "ambush-1.1.9.jar",
+                     "md5":  "905e32d44491423bf9ba985e294a9093",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/ambush-1.1.9.jar"
+                 },
+                 {
+                     "name":  "amendments-1.21-2.3.5-neoforge",
+                     "filename":  "amendments-1.21-2.3.5-neoforge.jar",
+                     "md5":  "380390b80985d74665627097acd07258",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/amendments-1.21-2.3.5-neoforge.jar"
+                 },
+                 {
+                     "name":  "ancient_remnants-1.5.2+1.21.1-neoforge",
+                     "filename":  "ancient_remnants-1.5.2_1.21.1-neoforge.jar",
+                     "md5":  "d36cfa26e00623b2d2012774d0863181",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/ancient_remnants-1.5.2_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "another_furniture-neoforge-4.0.3",
+                     "filename":  "another_furniture-neoforge-4.0.3.jar",
+                     "md5":  "7269d5a584bf3b892fd75efff23f1aab",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/another_furniture-neoforge-4.0.3.jar"
+                 },
+                 {
+                     "name":  "antarchy-2.5.2+1.21.1-neoforge",
+                     "filename":  "antarchy-2.5.2_1.21.1-neoforge.jar",
+                     "md5":  "08a29df068db3e5d0c5f2636f3c70c3d",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/antarchy-2.5.2_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "anthology-1.0.10+1.21.1-neoforge",
+                     "filename":  "anthology-1.0.10_1.21.1-neoforge.jar",
+                     "md5":  "4032cc8341597af4a5fd4dc4b9239ab3",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/anthology-1.0.10_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "antos-neoforge-1.21.1-1.7.0",
+                     "filename":  "antos-neoforge-1.21.1-1.7.0.jar",
+                     "md5":  "cfb2f38dc287683ec619cf903b322a1b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/antos-neoforge-1.21.1-1.7.0.jar"
+                 },
+                 {
+                     "name":  "aquamirae-neoforge-1.21.1-7.2.13",
+                     "filename":  "aquamirae-neoforge-1.21.1-7.2.13.jar",
+                     "md5":  "b1adb5cf0ed8d0ce518dd97744b70655",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/aquamirae-neoforge-1.21.1-7.2.13.jar"
+                 },
+                 {
+                     "name":  "architectury-13.0.12-neoforge",
+                     "filename":  "architectury-13.0.12-neoforge.jar",
+                     "md5":  "856f166b6a964502078ce9d4a5c76013",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/architectury-13.0.12-neoforge.jar"
+                 },
+                 {
+                     "name":  "Armageddon for NeoForge 1.21.1 (v3.3.0c) - Polished",
+                     "filename":  "Armageddon_for_NeoForge_1.21.1_v3.3.0c_-_Polished.jar",
+                     "md5":  "898c48258b28edc6552cae8cd525cf1c",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Armageddon_for_NeoForge_1.21.1_v3.3.0c_-_Polished.jar"
+                 },
+                 {
+                     "name":  "bclib-21.0.31",
+                     "filename":  "bclib-21.0.31.jar",
+                     "md5":  "9853b82cd87c78b3ac738aee56a30267",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/bclib-21.0.31.jar"
+                 },
+                 {
+                     "name":  "bettercombat-neoforge-2.4.0+1.21.1",
+                     "filename":  "bettercombat-neoforge-2.4.0_1.21.1.jar",
+                     "md5":  "73b115123b9d41b211c5acda16df738f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.5-1121/bettercombat-neoforge-2.4.0_1.21.1.jar"
+                 },
+                 {
+                     "name":  "BetterNether-21.0.31",
+                     "filename":  "BetterNether-21.0.31.jar",
+                     "md5":  "5069a6f3020a3ada7d980bea5eac3ee8",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/BetterNether-21.0.31.jar"
+                 },
+                 {
+                     "name":  "better_mob_combat_reimagined-1.1.22",
+                     "filename":  "better_mob_combat_reimagined-1.1.22.jar",
+                     "md5":  "b25da4323699a5b470f9972741a815b7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/better_mob_combat_reimagined-1.1.22.jar"
+                 },
+                 {
+                     "name":  "BiomesOPlenty-neoforge-1.21.1-21.1.0.14",
+                     "filename":  "BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar",
+                     "md5":  "6ebaeb8ba896b40b983df4f76f09de03",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/BiomesOPlenty-neoforge-1.21.1-21.1.0.14.jar"
+                 },
+                 {
+                     "name":  "bodtranslated-1.21.1-neoforge-1.0.0-1.4.2",
+                     "filename":  "bodtranslated-1.21.1-neoforge-1.0.0-1.4.2.jar",
+                     "md5":  "83189e3361dd1bae5a86a4fbd6d851eb",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/bodtranslated-1.21.1-neoforge-1.0.0-1.4.2.jar"
+                 },
+                 {
+                     "name":  "bookofdragons-1.4.2-1.21.1",
+                     "filename":  "bookofdragons-1.4.2-1.21.1.jar",
+                     "md5":  "fc583ffe14949904c713c0d350682cc8",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/bookofdragons-1.4.2-1.21.1.jar"
+                 },
+                 {
+                     "name":  "boss_checklist-neoforge-5.4.0+1.21.1",
+                     "filename":  "boss_checklist-neoforge-5.4.0_1.21.1.jar",
+                     "md5":  "1fe393c603871948eee7122604d8c987",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/boss_checklist-neoforge-5.4.0_1.21.1.jar"
+                 },
+                 {
+                     "name":  "BrewinAndChewin-neoforge-4.5.0+1.21.1",
+                     "filename":  "BrewinAndChewin-neoforge-4.5.0_1.21.1.jar",
+                     "md5":  "4548d2c0d5813e5a0acaf5c68a86ec6c",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/BrewinAndChewin-neoforge-4.5.0_1.21.1.jar"
+                 },
+                 {
+                     "name":  "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124",
+                     "filename":  "c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar",
+                     "md5":  "24e75b153860182fb2f152c538f6da80",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.jar"
+                 },
+                 {
+                     "name":  "CarbonConfig-Neoforge-1.21.1-2.0.3",
+                     "filename":  "CarbonConfig-Neoforge-1.21.1-2.0.3.jar",
+                     "md5":  "8743a8205547121c56d2d2ee94443526",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/CarbonConfig-Neoforge-1.21.1-2.0.3.jar"
+                 },
+                 {
+                     "name":  "Chimes-v2.1.1-1.21.1-NeoForge",
+                     "filename":  "Chimes-v2.1.1-1.21.1-NeoForge.jar",
+                     "md5":  "eeec4408850a4dfb0c8a03c419e3f3b7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Chimes-v2.1.1-1.21.1-NeoForge.jar"
+                 },
+                 {
+                     "name":  "chunksending-1.21-2.8",
+                     "filename":  "chunksending-1.21-2.8.jar",
+                     "md5":  "26ab7a25a7796c562b743cd19ad12ad0",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/chunksending-1.21-2.8.jar"
+                 },
+                 {
+                     "name":  "cloth-config-15.0.140-neoforge",
+                     "filename":  "cloth-config-15.0.140-neoforge.jar",
+                     "md5":  "4c3757160403fcccb8ad468c2ea22862",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/cloth-config-15.0.140-neoforge.jar"
+                 },
+                 {
+                     "name":  "Clumps-neoforge-1.21.1-19.0.0.1",
+                     "filename":  "Clumps-neoforge-1.21.1-19.0.0.1.jar",
+                     "md5":  "8b42a9d7a72bde90fa061d17e2859e7b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/Clumps-neoforge-1.21.1-19.0.0.1.jar"
+                 },
+                 {
+                     "name":  "connectivity-1.21.1-7.6",
+                     "filename":  "connectivity-1.21.1-7.6.jar",
+                     "md5":  "f2d38f850688eefa338b807801df2b4b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/connectivity-1.21.1-7.6.jar"
+                 },
+                 {
+                     "name":  "create-1.21.1-6.0.10",
+                     "filename":  "create-1.21.1-6.0.10.jar",
+                     "md5":  "179189c52b45a469e683570be4e77188",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.43-0236/create-1.21.1-6.0.10.jar"
+                 },
+                 {
+                     "name":  "create-aeronautics-bundled-1.21.1-1.3.3",
+                     "filename":  "create-aeronautics-bundled-1.21.1-1.3.3.jar",
+                     "md5":  "57dcd062476bad02d3d51537e21c06a0",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/create-aeronautics-bundled-1.21.1-1.3.3.jar"
+                 },
+                 {
+                     "name":  "create-animal-harness-0.1.1",
+                     "filename":  "create-animal-harness-0.1.1.jar",
+                     "md5":  "5a20de57384252babefe9b32fcfd8149",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/create-animal-harness-0.1.1.jar"
+                 },
+                 {
+                     "name":  "create_submarine-3.4.8",
+                     "filename":  "create_submarine-3.4.8.jar",
+                     "md5":  "d7215d224bc6e523237a782e890404c2",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/create_submarine-3.4.8.jar"
+                 },
+                 {
+                     "name":  "crittersandcompanions-neoforge-1.21.1-2.7.0",
+                     "filename":  "crittersandcompanions-neoforge-1.21.1-2.7.0.jar",
+                     "md5":  "ede12f7d45ce384f3f6e1443c83619e6",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/crittersandcompanions-neoforge-1.21.1-2.7.0.jar"
+                 },
+                 {
+                     "name":  "cr_aero_structures",
+                     "filename":  "cr_aero_structures.jar",
+                     "md5":  "af4aa7eb33f88a3a1751082ed8680a1c",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/cr_aero_structures.jar"
+                 },
+                 {
+                     "name":  "cupboard-1.21-2.9",
+                     "filename":  "cupboard-1.21-2.9.jar",
+                     "md5":  "9cc5caf701898ba7236ca1e841d9049b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/cupboard-1.21-2.9.jar"
+                 },
+                 {
+                     "name":  "curios-neoforge-9.6.1+1.21.1",
+                     "filename":  "curios-neoforge-9.6.1_1.21.1.jar",
+                     "md5":  "f20aca8c63f25e0897f5c877c490e5c7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/curios-neoforge-9.6.1_1.21.1.jar"
+                 },
+                 {
+                     "name":  "darkdoppelganger-4.6.0-1.21.1",
+                     "filename":  "darkdoppelganger-4.6.0-1.21.1.jar",
+                     "md5":  "266a2f204783f94ebf0dabc960b375f8",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/darkdoppelganger-4.6.0-1.21.1.jar"
+                 },
+                 {
+                     "name":  "deployer-1.1.0",
+                     "filename":  "deployer-1.1.0.jar",
+                     "md5":  "757b7db1574cf00da74a013fb4ed1808",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/deployer-1.1.0.jar"
+                 },
+                 {
+                     "name":  "diegesis-neoforge-1.21.1-1.0.0-beta.19.4",
+                     "filename":  "diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar",
+                     "md5":  "892b1a8748e376d2012591bb8ae9edb8",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/diegesis-neoforge-1.21.1-1.0.0-beta.19.4.jar"
+                 },
+                 {
+                     "name":  "dungeonclaims-neoforge-1.21.1-1.26.12.3",
+                     "filename":  "dungeonclaims-neoforge-1.21.1-1.26.12.3.jar",
+                     "md5":  "741c3cff1aa27bc27d7cffe55a712b38",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/dungeonclaims-neoforge-1.21.1-1.26.12.3.jar"
+                 },
+                 {
+                     "name":  "DungeonConfig-1.21.1-neoforge-1.26.11.2",
+                     "filename":  "DungeonConfig-1.21.1-neoforge-1.26.11.2.jar",
+                     "md5":  "188fd022ef0c7c60ec72203689912e47",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/DungeonConfig-1.21.1-neoforge-1.26.11.2.jar"
+                 },
+                 {
+                     "name":  "dungeonmap-neoforge-1.21.1-1.26.12.2",
+                     "filename":  "dungeonmap-neoforge-1.21.1-1.26.12.2.jar",
+                     "md5":  "bd04da3db473c540b4f1b4183bd86780",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/dungeonmap-neoforge-1.21.1-1.26.12.2.jar"
+                 },
+                 {
+                     "name":  "dungeonminimap-neoforge-1.21.1-1.26.12.2",
+                     "filename":  "dungeonminimap-neoforge-1.21.1-1.26.12.2.jar",
+                     "md5":  "5a9b32254e5a6f1d8c0ae36d7ec4ad05",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/dungeonminimap-neoforge-1.21.1-1.26.12.2.jar"
+                 },
+                 {
+                     "name":  "dungeonparty-neoforge-1.21.1-1.26.12.2",
+                     "filename":  "dungeonparty-neoforge-1.21.1-1.26.12.2.jar",
+                     "md5":  "e6e0a7f2416d50238f8ef785a86fbaeb",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/dungeonparty-neoforge-1.21.1-1.26.12.2.jar"
+                 },
+                 {
+                     "name":  "EclipticSeasons-1.21.1-neoforge-0.15.6.0.1",
+                     "filename":  "EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar",
+                     "md5":  "2f894314908e56425f47473f564f1fe9",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.8.1-1355/EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar"
+                 },
+                 {
+                     "name":  "emi-1.1.24+1.21.1+neoforge",
+                     "filename":  "emi-1.1.24_1.21.1_neoforge.jar",
+                     "md5":  "e4aede758ec7c675d2255234df7ed4ff",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.5-1121/emi-1.1.24_1.21.1_neoforge.jar"
+                 },
+                 {
+                     "name":  "entity_model_features-3.3.11-1.21-neoforge",
+                     "filename":  "entity_model_features-3.3.11-1.21-neoforge.jar",
+                     "md5":  "9ddd1c220b916087fc441c0f6adec94b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/entity_model_features-3.3.11-1.21-neoforge.jar"
+                 },
+                 {
+                     "name":  "entity_sound_features-0.8.2-1.21-neoforge",
+                     "filename":  "entity_sound_features-0.8.2-1.21-neoforge.jar",
+                     "md5":  "ca1f229191b29f6fd29044674eb91905",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/entity_sound_features-0.8.2-1.21-neoforge.jar"
+                 },
+                 {
+                     "name":  "entity_texture_features-7.2.5-1.21-neoforge",
+                     "filename":  "entity_texture_features-7.2.5-1.21-neoforge.jar",
+                     "md5":  "19ef3582014439ce967f11b002ca8b04",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/entity_texture_features-7.2.5-1.21-neoforge.jar"
+                 },
+                 {
+                     "name":  "FarmersDelight-1.21.1-1.3.4",
+                     "filename":  "FarmersDelight-1.21.1-1.3.4.jar",
+                     "md5":  "588f140d2c343e9029dc30f10b73fdd4",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/FarmersDelight-1.21.1-1.3.4.jar"
+                 },
+                 {
+                     "name":  "fastasyncworldsave-1.21-2.6",
+                     "filename":  "fastasyncworldsave-1.21-2.6.jar",
+                     "md5":  "4df9371b5466dfbb56c375f4963f2845",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.5-1121/fastasyncworldsave-1.21-2.6.jar"
+                 },
+                 {
+                     "name":  "FastSuite-1.21.1-6.0.7",
+                     "filename":  "FastSuite-1.21.1-6.0.7.jar",
+                     "md5":  "966004408b33e6df06e6c71834217ffb",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/FastSuite-1.21.1-6.0.7.jar"
+                 },
+                 {
+                     "name":  "faunaengine-1.3-1.21.1-neoforge",
+                     "filename":  "faunaengine-1.3-1.21.1-neoforge.jar",
+                     "md5":  "c0ec1bda9ffe58b0cc1e1ccffe07d3a5",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/faunaengine-1.3-1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "ferritecore-7.0.3-neoforge",
+                     "filename":  "ferritecore-7.0.3-neoforge.jar",
+                     "md5":  "e0374dac41d6c641903f9e241911e1d3",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/ferritecore-7.0.3-neoforge.jar"
+                 },
+                 {
+                     "name":  "fight_club-neoforge-1.21.1-1.1.1",
+                     "filename":  "fight_club-neoforge-1.21.1-1.1.1.jar",
+                     "md5":  "c9997a903f8564efe3cb5e8097b098f2",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/fight_club-neoforge-1.21.1-1.1.1.jar"
+                 },
+                 {
+                     "name":  "forgerust-0.1.7.4-alpha-mc1.21.1-neoforge",
+                     "filename":  "forgerust-0.1.7.4-alpha-mc1.21.1-neoforge.jar",
+                     "md5":  "54fde1c18c5dcec9d34f1e25be683615",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.8.1-1355/forgerust-0.1.7.4-alpha-mc1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "forgified-fabric-api-0.116.15+2.3.6+1.21.1",
+                     "filename":  "forgified-fabric-api-0.116.15_2.3.6_1.21.1.jar",
+                     "md5":  "4b698a05cf4058f877faf6ccf6665705",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/forgified-fabric-api-0.116.15_2.3.6_1.21.1.jar"
+                 },
+                 {
+                     "name":  "fragmentum-5.5.0+1.21.1-neoforge",
+                     "filename":  "fragmentum-5.5.0_1.21.1-neoforge.jar",
+                     "md5":  "1a12b249b78c97c5ff3c66141ef7b3f4",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/fragmentum-5.5.0_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "framework-neoforge-1.21.1-0.13.11",
+                     "filename":  "framework-neoforge-1.21.1-0.13.11.jar",
+                     "md5":  "06f94f31d9e0b59c8b42a5b0df7013d6",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/framework-neoforge-1.21.1-0.13.11.jar"
+                 },
+                 {
+                     "name":  "geckolib-neoforge-1.21.1-4.9.6",
+                     "filename":  "geckolib-neoforge-1.21.1-4.9.6.jar",
+                     "md5":  "c31be425b75880063ad622b86ae0fb93",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/geckolib-neoforge-1.21.1-4.9.6.jar"
+                 },
+                 {
+                     "name":  "GeneticEditor-NeoForge-0.6.2",
+                     "filename":  "GeneticEditor-NeoForge-0.6.2.jar",
+                     "md5":  "05c5cf0b3fe116564c5c3aa00f80f371",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/GeneticEditor-NeoForge-0.6.2.jar"
+                 },
+                 {
+                     "name":  "getittogetherdrops-neoforge-1.21.5-1.4",
+                     "filename":  "getittogetherdrops-neoforge-1.21.5-1.4.jar",
+                     "md5":  "c0259885d0d200894ce449fc95a1b63b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/getittogetherdrops-neoforge-1.21.5-1.4.jar"
+                 },
+                 {
+                     "name":  "GlitchCore-neoforge-1.21.1-2.1.0.2",
+                     "filename":  "GlitchCore-neoforge-1.21.1-2.1.0.2.jar",
+                     "md5":  "f7023ce8ea2a8fd4b420c4b36f93b277",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/GlitchCore-neoforge-1.21.1-2.1.0.2.jar"
+                 },
+                 {
+                     "name":  "graveyard-NEOFORGE-4.0.1+mc1.21.1",
+                     "filename":  "graveyard-NEOFORGE-4.0.1_mc1.21.1.jar",
+                     "md5":  "f1f32b257858fcf59a80068cb748413f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/graveyard-NEOFORGE-4.0.1_mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "handcrafted-neoforge-1.21.1-4.0.3",
+                     "filename":  "handcrafted-neoforge-1.21.1-4.0.3.jar",
+                     "md5":  "0f875f5741a6fad6f1c4f6fdbe5f538b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/handcrafted-neoforge-1.21.1-4.0.3.jar"
+                 },
+                 {
+                     "name":  "handson_delight-neoforge-1.21.1-1.8.0",
+                     "filename":  "handson_delight-neoforge-1.21.1-1.8.0.jar",
+                     "md5":  "ec638fe046737c3b9e1f4fe09064c80d",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/handson_delight-neoforge-1.21.1-1.8.0.jar"
+                 },
+                 {
+                     "name":  "handson_furniture-neoforge-1.21.1-1.2.1",
+                     "filename":  "handson_furniture-neoforge-1.21.1-1.2.1.jar",
+                     "md5":  "b13ba5208a56bd5ab81f648698a15509",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/handson_furniture-neoforge-1.21.1-1.2.1.jar"
+                 },
+                 {
+                     "name":  "handson_letsdo-neoforge-1.21.1-1.3.2",
+                     "filename":  "handson_letsdo-neoforge-1.21.1-1.3.2.jar",
+                     "md5":  "39d58c108c653a692f290bd9d38c9e14",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/handson_letsdo-neoforge-1.21.1-1.3.2.jar"
+                 },
+                 {
+                     "name":  "handson_vanilla-neoforge-1.21.1-1.2.6",
+                     "filename":  "handson_vanilla-neoforge-1.21.1-1.2.6.jar",
+                     "md5":  "34e16712b02ef8e5fc92ea9040733375",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/handson_vanilla-neoforge-1.21.1-1.2.6.jar"
+                 },
+                 {
+                     "name":  "horizon-mind-1.8.45-v2",
+                     "filename":  "horizon-mind-1.8.45-v2.jar",
+                     "md5":  "d43ceb595e2277be1450f5f4f1354c0d",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.8-1146/horizon-mind-1.8.45-v2.jar"
+                 },
+                 {
+                     "name":  "horizon-nombres-1.0.0",
+                     "filename":  "horizon-nombres-1.0.0.jar",
+                     "md5":  "63f6f97cda3f7f23e9e2834b5b6fe198",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/horizon-nombres-1.0.0.jar"
+                 },
+                 {
+                     "name":  "horizon-playerbridge-1.0.0",
+                     "filename":  "horizon-playerbridge-1.0.0.jar",
+                     "md5":  "a4576bf46f54f04e9c146a137a47e83b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/horizon-playerbridge-1.0.0.jar"
+                 },
+                 {
+                     "name":  "horizon-recruit-news-1.0.0",
+                     "filename":  "horizon-recruit-news-1.0.0.jar",
+                     "md5":  "8f7d89fbe383f15046fdcf9a85711007",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/horizon-recruit-news-1.0.0.jar"
+                 },
+                 {
+                     "name":  "horizonclaimbridge-1.2.0",
+                     "filename":  "horizonclaimbridge-1.2.0.jar",
+                     "md5":  "19035021cf004568d46d4617988f3f17",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.8.1-1355/horizonclaimbridge-1.2.0.jar"
+                 },
+                 {
+                     "name":  "horizon_perf_opt-1.0.0",
+                     "filename":  "horizon_perf_opt-1.0.0.jar",
+                     "md5":  "5cef755a445b1175b30ac5bfafe40f9d",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/horizon_perf_opt-1.0.0.jar"
+                 },
+                 {
+                     "name":  "idas-1.14.0+1.21.1-neoforge",
+                     "filename":  "idas-1.14.0_1.21.1-neoforge.jar",
+                     "md5":  "7b8695cc6e9b2747deb4ec75f5ed8fee",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/idas-1.14.0_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "illusioner_luki_compat-1.0.0",
+                     "filename":  "illusioner_luki_compat-1.0.0.jar",
+                     "md5":  "d98f3bdbe7a6765f5a72895915b58758",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/illusioner_luki_compat-1.0.0.jar"
+                 },
+                 {
+                     "name":  "IMM v1.3.2-1.21.1",
+                     "filename":  "IMM_v1.3.2-1.21.1.jar",
+                     "md5":  "373502553d4807ca24a47508a521a270",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/IMM_v1.3.2-1.21.1.jar"
+                 },
+                 {
+                     "name":  "immersive_melodies-neoforge-0.8.6+1.21.1",
+                     "filename":  "immersive_melodies-neoforge-0.8.6_1.21.1.jar",
+                     "md5":  "c21c5442eb12e29829e41a67480654f6",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/immersive_melodies-neoforge-0.8.6_1.21.1.jar"
+                 },
+                 {
+                     "name":  "immersive_optimization-neoforge-1.21.1-0.3.0",
+                     "filename":  "immersive_optimization-neoforge-1.21.1-0.3.0.jar",
+                     "md5":  "53f6f5eecb4fc4470748806babc9aeaa",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/immersive_optimization-neoforge-1.21.1-0.3.0.jar"
+                 },
+                 {
+                     "name":  "integrated_api-neoforge-1.21.1-1.10.1",
+                     "filename":  "integrated_api-neoforge-1.21.1-1.10.1.jar",
+                     "md5":  "c5e31362acee2469a5f4873b722ac56e",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/integrated_api-neoforge-1.21.1-1.10.1.jar"
+                 },
+                 {
+                     "name":  "integrated_cataclysm-1.0.6+1.21.1-neoforge",
+                     "filename":  "integrated_cataclysm-1.0.6_1.21.1-neoforge.jar",
+                     "md5":  "bdd52020d7caf34fe9abb1c1a1b31118",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/integrated_cataclysm-1.0.6_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "integrated_patches v1.3.0-1.21.1",
+                     "filename":  "integrated_patches_v1.3.0-1.21.1.jar",
+                     "md5":  "49bd128e4116c39de7f2a24cfd063cec",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/integrated_patches_v1.3.0-1.21.1.jar"
+                 },
+                 {
+                     "name":  "integrated_villages-1.4.0+1.21.1-neoforge",
+                     "filename":  "integrated_villages-1.4.0_1.21.1-neoforge.jar",
+                     "md5":  "18e3f6e354b4c1a540ad6e0e01910542",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/integrated_villages-1.4.0_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "irons_lib-1.21.1-2.4.0",
+                     "filename":  "irons_lib-1.21.1-2.4.0.jar",
+                     "md5":  "16b80914f3445f75e2948db9550ddb4a",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/irons_lib-1.21.1-2.4.0.jar"
+                 },
+                 {
+                     "name":  "irons_spellbooks-1.21.1-3.16.4",
+                     "filename":  "irons_spellbooks-1.21.1-3.16.4.jar",
+                     "md5":  "359241b15a72f10bbd698ab543232a5f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/irons_spellbooks-1.21.1-3.16.4.jar"
+                 },
+                 {
+                     "name":  "Jade-1.21.1-NeoForge-15.10.6",
+                     "filename":  "Jade-1.21.1-NeoForge-15.10.6.jar",
+                     "md5":  "67b89f182472859d1e478477716c9462",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.3.0-2232/Jade-1.21.1-NeoForge-15.10.6.jar"
+                 },
+                 {
+                     "name":  "kotlinforforge-5.13.0-all",
+                     "filename":  "kotlinforforge-5.13.0-all.jar",
+                     "md5":  "4aa3558b0dde2f035fa5288505093e56",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/kotlinforforge-5.13.0-all.jar"
+                 },
+                 {
+                     "name":  "leaky-1.21-2.4",
+                     "filename":  "leaky-1.21-2.4.jar",
+                     "md5":  "ae878840fd20ad1add5f781736d2ed97",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/leaky-1.21-2.4.jar"
+                 },
+                 {
+                     "name":  "legendarysurvivaloverhaul-1.21.1-2.4.7.2",
+                     "filename":  "legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar",
+                     "md5":  "07717408acc18dd7cc64a45687bc0599",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.8.1-1355/legendarysurvivaloverhaul-1.21.1-2.4.7.2.jar"
+                 },
+                 {
+                     "name":  "legendary_monsters-2.2.4 MC 1.21.1",
+                     "filename":  "legendary_monsters-2.2.4_MC_1.21.1.jar",
+                     "md5":  "6b73d9c86115bd10bee0cecb345e95cc",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/legendary_monsters-2.2.4_MC_1.21.1.jar"
+                 },
+                 {
+                     "name":  "letmedespawn-neoforge-1.21.1-1.26.11.1",
+                     "filename":  "letmedespawn-neoforge-1.21.1-1.26.11.1.jar",
+                     "md5":  "4466651daf1ec38de2b9711db45819c2",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/letmedespawn-neoforge-1.21.1-1.26.11.1.jar"
+                 },
+                 {
+                     "name":  "letsdo-farm_and_charm-neoforge-1.1.31",
+                     "filename":  "letsdo-farm_and_charm-neoforge-1.1.31.jar",
+                     "md5":  "1e5335a557234218df6469aca1831f29",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/letsdo-farm_and_charm-neoforge-1.1.31.jar"
+                 },
+                 {
+                     "name":  "letsdo-foundation-neoforge-1.1.0",
+                     "filename":  "letsdo-foundation-neoforge-1.1.0.jar",
+                     "md5":  "25541640cf38e17df9a6909151feea4f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/letsdo-foundation-neoforge-1.1.0.jar"
+                 },
+                 {
+                     "name":  "letsdo-vinery-neoforge-1.5.6",
+                     "filename":  "letsdo-vinery-neoforge-1.5.6.jar",
+                     "md5":  "fcb5ffce0b3853ecca5aa1699fd3ad66",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/letsdo-vinery-neoforge-1.5.6.jar"
+                 },
+                 {
+                     "name":  "limitedchunks-1.21-4.1",
+                     "filename":  "limitedchunks-1.21-4.1.jar",
+                     "md5":  "ab430864559bd8b7a3c7ccf8e024ef19",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.5-1357/limitedchunks-1.21-4.1.jar"
+                 },
+                 {
+                     "name":  "lionfishapi-3.1",
+                     "filename":  "lionfishapi-3.1.jar",
+                     "md5":  "6103fe4848d0f8289431a0b307efc444",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.5-1121/lionfishapi-3.1.jar"
+                 },
+                 {
+                     "name":  "lithium-neoforge-0.15.4+mc1.21.1",
+                     "filename":  "lithium-neoforge-0.15.4_mc1.21.1.jar",
+                     "md5":  "969860e6a6ebe4dc2e2154b56f05483e",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.3.0-2232/lithium-neoforge-0.15.4_mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "lithostitched-1.8.1-neoforge-21.1",
+                     "filename":  "lithostitched-1.8.1-neoforge-21.1.jar",
+                     "md5":  "0571ab03ec6ceae36d44fc7e2fba2261",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/lithostitched-1.8.1-neoforge-21.1.jar"
+                 },
+                 {
+                     "name":  "livinghorizon-0.21.0-mc1.21.1-neoforge",
+                     "filename":  "livinghorizon-0.21.0-mc1.21.1-neoforge.jar",
+                     "md5":  "82d82674710c87b8f67457b4bb8dbc74",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.8.1-1355/livinghorizon-0.21.0-mc1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "logbegone-neoforge-1.21.1-1.0.3",
+                     "filename":  "logbegone-neoforge-1.21.1-1.0.3.jar",
+                     "md5":  "bcb679479b36762c5d98ba06479842a2",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/logbegone-neoforge-1.21.1-1.0.3.jar"
+                 },
+                 {
+                     "name":  "lukis-ancient-cities-v1.2",
+                     "filename":  "lukis-ancient-cities-v1.2.jar",
+                     "md5":  "7edb7e88f63960ad1b64012d1f2099f3",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/lukis-ancient-cities-v1.2.jar"
+                 },
+                 {
+                     "name":  "lukis-crazy-chambers-1.0.3",
+                     "filename":  "lukis-crazy-chambers-1.0.3.jar",
+                     "md5":  "35e2bbd2fa32e4ec42a8169ae4f203f7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.3.0-2232/lukis-crazy-chambers-1.0.3.jar"
+                 },
+                 {
+                     "name":  "lukis-grand-capitals-1.1.3",
+                     "filename":  "lukis-grand-capitals-1.1.3.jar",
+                     "md5":  "52b4bf12f992e8255cb75f749d240697",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.3.0-2232/lukis-grand-capitals-1.1.3.jar"
+                 },
+                 {
+                     "name":  "lukis-strongholds-v1.0",
+                     "filename":  "lukis-strongholds-v1.0.jar",
+                     "md5":  "e5a1225c39dcea19b71d70b55ddfdf62",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/lukis-strongholds-v1.0.jar"
+                 },
+                 {
+                     "name":  "lukis-woodland-mansions-v1.0",
+                     "filename":  "lukis-woodland-mansions-v1.0.jar",
+                     "md5":  "8578d67ea137f96b8f517bdf400cf6a9",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/lukis-woodland-mansions-v1.0.jar"
+                 },
+                 {
+                     "name":  "L_Ender\u0027s Cataclysm 1.21.1-3.33",
+                     "filename":  "L_Enders_Cataclysm_1.21.1-3.33.jar",
+                     "md5":  "b1ae1220c6e80c5d64d08857e9817939",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/L_Enders_Cataclysm_1.21.1-3.33.jar"
+                 },
+                 {
+                     "name":  "midnightlib-neoforge-1.10.0+1.21.1",
+                     "filename":  "midnightlib-neoforge-1.10.0_1.21.1.jar",
+                     "md5":  "89d0e5ca2b98db4bca70ed3ebdffb3af",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/midnightlib-neoforge-1.10.0_1.21.1.jar"
+                 },
+                 {
+                     "name":  "minecells-neoforge-2.0.3-neoforge.0.2",
+                     "filename":  "minecells-neoforge-2.0.3-neoforge.0.2.jar",
+                     "md5":  "62f8f615ce304c7b1df9de8da12bff72",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/minecells-neoforge-2.0.3-neoforge.0.2.jar"
+                 },
+                 {
+                     "name":  "modernfix-neoforge-5.28.0+mc1.21.1",
+                     "filename":  "modernfix-neoforge-5.28.0_mc1.21.1.jar",
+                     "md5":  "d1a7b653f6f8023f75c894ef952acb39",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/modernfix-neoforge-5.28.0_mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "modonomicon-1.21.1-neoforge-1.123.2",
+                     "filename":  "modonomicon-1.21.1-neoforge-1.123.2.jar",
+                     "md5":  "b941e722a0874a566521267f30dba51a",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/modonomicon-1.21.1-neoforge-1.123.2.jar"
+                 },
+                 {
+                     "name":  "MoogsMineshaftsReimagined-universal-1.21-1.1.0",
+                     "filename":  "MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
+                     "md5":  "94e2eb0b648765428b75d88d9a0e4234",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar"
+                 },
+                 {
+                     "name":  "MoogsStructureLib-neoforge-1.21.1-3.4.2",
+                     "filename":  "MoogsStructureLib-neoforge-1.21.1-3.4.2.jar",
+                     "md5":  "29df9e331f44b5c3c04a7ea00dd13d9a",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/MoogsStructureLib-neoforge-1.21.1-3.4.2.jar"
+                 },
+                 {
+                     "name":  "MoogsTemplesReimagined-universal-1.21-2.0.4",
+                     "filename":  "MoogsTemplesReimagined-universal-1.21-2.0.4.jar",
+                     "md5":  "8724d8f60d7a8afe7b99950faa4bd6d5",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/MoogsTemplesReimagined-universal-1.21-2.0.4.jar"
+                 },
+                 {
+                     "name":  "MoogsVoyagerStructures-universal-1.21-5.1.3",
+                     "filename":  "MoogsVoyagerStructures-universal-1.21-5.1.3.jar",
+                     "md5":  "17b295cdfc4e49babcc2d59514830760",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/MoogsVoyagerStructures-universal-1.21-5.1.3.jar"
+                 },
+                 {
+                     "name":  "moonlight-1.21.1-3.9.3-neoforge",
+                     "filename":  "moonlight-1.21.1-3.9.3-neoforge.jar",
+                     "md5":  "70c65745ca86825c3a87af316c4dca65",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/moonlight-1.21.1-3.9.3-neoforge.jar"
+                 },
+                 {
+                     "name":  "morealbinos-1.0.8",
+                     "filename":  "morealbinos-1.0.8.jar",
+                     "md5":  "711cb6f624235af75bf52060778dc648",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/morealbinos-1.0.8.jar"
+                 },
+                 {
+                     "name":  "mowziesmobs-1.21.1-1.8.2",
+                     "filename":  "mowziesmobs-1.21.1-1.8.2.jar",
+                     "md5":  "5ca87731e5c0b4834a4a2e9a435a5cac",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.5-1121/mowziesmobs-1.21.1-1.8.2.jar"
+                 },
+                 {
+                     "name":  "MutantMonsters-v21.1.1-1.21.1-NeoForge",
+                     "filename":  "MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
+                     "md5":  "7c503285a54808a9ae80b2364156bd20",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.0-2346/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar"
+                 },
+                 {
+                     "name":  "mythsandlegends-0.0.8.6",
+                     "filename":  "mythsandlegends-0.0.8.6.jar",
+                     "md5":  "02faa51cad187176fdea29597a41c967",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.3.0-2232/mythsandlegends-0.0.8.6.jar"
+                 },
+                 {
+                     "name":  "naturalist-2.0.7-neoforge-1.21.1",
+                     "filename":  "naturalist-2.0.7-neoforge-1.21.1.jar",
+                     "md5":  "547702cf6bb08c5043a58ae05d6aef23",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/naturalist-2.0.7-neoforge-1.21.1.jar"
+                 },
+                 {
+                     "name":  "noisium-neoforge-2.7.0+mc1.21-1.21.1",
+                     "filename":  "noisium-neoforge-2.7.0_mc1.21-1.21.1.jar",
+                     "md5":  "2c7cf8892e4a59130b479ccfcac4ff0e",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/noisium-neoforge-2.7.0_mc1.21-1.21.1.jar"
+                 },
+                 {
+                     "name":  "owo-lib-neoforge-0.12.15.6-beta.1+1.21",
+                     "filename":  "owo-lib-neoforge-0.12.15.6-beta.1_1.21.jar",
+                     "md5":  "7f32dc03afe6f49fe8e08c99c3050d9d",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/owo-lib-neoforge-0.12.15.6-beta.1_1.21.jar"
+                 },
+                 {
+                     "name":  "physics-mod-pro-v188m-neoforge-mc-1.21.1",
+                     "filename":  "physics-mod-pro-v188m-neoforge-mc-1.21.1.jar",
+                     "md5":  "419aef0d2b1bcbc309dd96e7b48fb593",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/physics-mod-pro-v188m-neoforge-mc-1.21.1.jar"
+                 },
+                 {
+                     "name":  "Placebo-1.21.1-9.9.4",
+                     "filename":  "Placebo-1.21.1-9.9.4.jar",
+                     "md5":  "aa28b32050534747dab7fa167e443c1a",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Placebo-1.21.1-9.9.4.jar"
+                 },
+                 {
+                     "name":  "player-animation-lib-forge-2.0.4+1.21.1",
+                     "filename":  "player-animation-lib-forge-2.0.4_1.21.1.jar",
+                     "md5":  "ecb81c9479605db12a77bea774b88406",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.3.0-2232/player-animation-lib-forge-2.0.4_1.21.1.jar"
+                 },
+                 {
+                     "name":  "puffish_biome_dither-1.0.0-1.21-neoforge",
+                     "filename":  "puffish_biome_dither-1.0.0-1.21-neoforge.jar",
+                     "md5":  "63b40dd8041824f0de1bb2bc6b6906d8",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/puffish_biome_dither-1.0.0-1.21-neoforge.jar"
+                 },
+                 {
+                     "name":  "puzzleslib-v21.1.66-mc1.21.1+neoforge",
+                     "filename":  "puzzleslib-v21.1.66-mc1.21.1_neoforge.jar",
+                     "md5":  "0285f0a5f92265c50e41d08207166c77",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/puzzleslib-v21.1.66-mc1.21.1_neoforge.jar"
+                 },
+                 {
+                     "name":  "Quark-4.1-489",
+                     "filename":  "Quark-4.1-489.jar",
+                     "md5":  "e130e65543ea5257adfdb6604eea3f12",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Quark-4.1-489.jar"
+                 },
+                 {
+                     "name":  "railways-0.3.0-beta.2+neoforge-mc1.21.1",
+                     "filename":  "railways-0.3.0-beta.2_neoforge-mc1.21.1.jar",
+                     "md5":  "9efd8e746e62acfcb80301cdcdfaa6e7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/railways-0.3.0-beta.2_neoforge-mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "realmrpg_balloons-1.0.0-neoforge-1.21.1",
+                     "filename":  "realmrpg_balloons-1.0.0-neoforge-1.21.1.jar",
+                     "md5":  "9133231ce6408719f97f50f012debddc",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/realmrpg_balloons-1.0.0-neoforge-1.21.1.jar"
+                 },
+                 {
+                     "name":  "recipeessentials-1.21-4.0",
+                     "filename":  "recipeessentials-1.21-4.0.jar",
+                     "md5":  "c6d1e7fb82f49e0d1a423d6bf41ad1fb",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/recipeessentials-1.21-4.0.jar"
+                 },
+                 {
+                     "name":  "recruits-1.21.1-1.15.2",
+                     "filename":  "recruits-1.21.1-1.15.2.jar",
+                     "md5":  "329794317d53cc44bdc015aa1e2c4622",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/recruits-1.21.1-1.15.2.jar"
+                 },
+                 {
+                     "name":  "recruitsvillages-1.1.0-horizon-neoforge-1.21.1-v2",
+                     "filename":  "recruitsvillages-1.1.0-horizon-neoforge-1.21.1-v2.jar",
+                     "md5":  "bbec138cd8b48f221f2ff6e2616024b9",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.8-1146/recruitsvillages-1.1.0-horizon-neoforge-1.21.1-v2.jar"
+                 },
+                 {
+                     "name":  "refurbished_furniture-neoforge-1.21.1-1.0.22",
+                     "filename":  "refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
+                     "md5":  "7379bc72b92f838949c073961dc72351",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
+                 },
+                 {
+                     "name":  "resourcefulconfig-neoforge-1.21-3.0.11",
+                     "filename":  "resourcefulconfig-neoforge-1.21-3.0.11.jar",
+                     "md5":  "84ff2805a591b10d22b7e0c69b44246c",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/resourcefulconfig-neoforge-1.21-3.0.11.jar"
+                 },
+                 {
+                     "name":  "resourcefullib-neoforge-1.21-3.0.12",
+                     "filename":  "resourcefullib-neoforge-1.21-3.0.12.jar",
+                     "md5":  "32da88903167d24bb20febeeb2c79225",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/resourcefullib-neoforge-1.21-3.0.12.jar"
+                 },
+                 {
+                     "name":  "RespawningAnimals-v21.1.2-1.21.1-NeoForge",
+                     "filename":  "RespawningAnimals-v21.1.2-1.21.1-NeoForge.jar",
+                     "md5":  "28c49bafde4ef9b27f8b427168b17140",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.86-1506/RespawningAnimals-v21.1.2-1.21.1-NeoForge.jar"
+                 },
+                 {
+                     "name":  "RidersGear-2.1.0-neoforge-1.21.1",
+                     "filename":  "RidersGear-2.1.0-neoforge-1.21.1.jar",
+                     "md5":  "bcf61f9da119c7bc6b25959dbfca6d2d",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/RidersGear-2.1.0-neoforge-1.21.1.jar"
+                 },
+                 {
+                     "name":  "sable-neoforge-1.21.1-2.0.6",
+                     "filename":  "sable-neoforge-1.21.1-2.0.6.jar",
+                     "md5":  "d993da0e7c149976dc9ab42b22a5686f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/sable-neoforge-1.21.1-2.0.6.jar"
+                 },
+                 {
+                     "name":  "saturn-mc1.21.1-0.1.5",
+                     "filename":  "saturn-mc1.21.1-0.1.5.jar",
+                     "md5":  "f05622f75f99d76cab97388c57d7f22e",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/saturn-mc1.21.1-0.1.5.jar"
+                 },
+                 {
+                     "name":  "sculkhorde-1.21.1-1.13.0-BETA-2",
+                     "filename":  "sculkhorde-1.21.1-1.13.0-BETA-2.jar",
+                     "md5":  "6fddf6aef2ff539ff7ceed0ea485117f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/sculkhorde-1.21.1-1.13.0-BETA-2.jar"
+                 },
+                 {
+                     "name":  "servercore-neoforge-1.5.19+1.21.1",
+                     "filename":  "servercore-neoforge-1.5.19_1.21.1.jar",
+                     "md5":  "4fc82f2fe4ad2f93fcbe07130428101b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/servercore-neoforge-1.5.19_1.21.1.jar"
+                 },
+                 {
+                     "name":  "sizeable_foliage-neoforge-1.21.1-1.4.0",
+                     "filename":  "sizeable_foliage-neoforge-1.21.1-1.4.0.jar",
+                     "md5":  "72a4bef1c7edfa7acdcb2e1351e4d00f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/sizeable_foliage-neoforge-1.21.1-1.4.0.jar"
+                 },
+                 {
+                     "name":  "slabdepthcompat-1.2.0",
+                     "filename":  "slabdepthcompat-1.2.0.jar",
+                     "md5":  "765fceac57ae125217db3b96915a57b9",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.8.1-1355/slabdepthcompat-1.2.0.jar"
+                 },
+                 {
+                     "name":  "smoothchunk-1.21-4.1",
+                     "filename":  "smoothchunk-1.21-4.1.jar",
+                     "md5":  "a3c55088f5e9b228e8e94ae20e639a7a",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.5-1121/smoothchunk-1.21-4.1.jar"
+                 },
+                 {
+                     "name":  "smooth_steps-neoforge-1.1.0",
+                     "filename":  "smooth_steps-neoforge-1.1.0.jar",
+                     "md5":  "69423d53414f59621252dd729f6a77a7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/smooth_steps-neoforge-1.1.0.jar"
+                 },
+                 {
+                     "name":  "spark-1.10.124-neoforge",
+                     "filename":  "spark-1.10.124-neoforge.jar",
+                     "md5":  "a61dd250e618f8fd62fc6b0943831c50",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/spark-1.10.124-neoforge.jar"
+                 },
+                 {
+                     "name":  "sparsestructures-neoforge-1.21.1-3.0",
+                     "filename":  "sparsestructures-neoforge-1.21.1-3.0.jar",
+                     "md5":  "ad2f0528870dc4f1dd462d5a56387973",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/sparsestructures-neoforge-1.21.1-3.0.jar"
+                 },
+                 {
+                     "name":  "SSRD-2.1.0-1.21.1",
+                     "filename":  "SSRD-2.1.0-1.21.1.jar",
+                     "md5":  "b398adbd324c518330df698d4a90d145",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/SSRD-2.1.0-1.21.1.jar"
+                 },
+                 {
+                     "name":  "StreamsReflowing-1.21.1-neoforge-2.17.5",
+                     "filename":  "StreamsReflowing-1.21.1-neoforge-2.17.5.jar",
+                     "md5":  "d660b6f5613b6bc3adcf5bdee30c2591",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/StreamsReflowing-1.21.1-neoforge-2.17.5.jar"
+                 },
+                 {
+                     "name":  "structureessentials-1.21.1-4.8",
+                     "filename":  "structureessentials-1.21.1-4.8.jar",
+                     "md5":  "9f5f1da6399a3912a658abc13a8d36f3",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/structureessentials-1.21.1-4.8.jar"
+                 },
+                 {
+                     "name":  "structure_layout_optimizer-neoforge-1.0.13",
+                     "filename":  "structure_layout_optimizer-neoforge-1.0.13.jar",
+                     "md5":  "d7400118c6ecbc612e3ebfa37cb1299e",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/structure_layout_optimizer-neoforge-1.0.13.jar"
+                 },
+                 {
+                     "name":  "supplementaries-1.21.1-4.1.4-neoforge",
+                     "filename":  "supplementaries-1.21.1-4.1.4-neoforge.jar",
+                     "md5":  "795c5dffdcd9118d892670ff09988979",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/supplementaries-1.21.1-4.1.4-neoforge.jar"
+                 },
+                 {
+                     "name":  "tectonic-3.0.28-neoforge-21.1",
+                     "filename":  "tectonic-3.0.28-neoforge-21.1.jar",
+                     "md5":  "c9cc09d090a7c7f86c4251b478958d44",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/tectonic-3.0.28-neoforge-21.1.jar"
+                 },
+                 {
+                     "name":  "TerraBlender-neoforge-1.21.1-4.1.0.8",
+                     "filename":  "TerraBlender-neoforge-1.21.1-4.1.0.8.jar",
+                     "md5":  "66fc7a85676199608348681d006d8c2e",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/TerraBlender-neoforge-1.21.1-4.1.0.8.jar"
+                 },
+                 {
+                     "name":  "terrain_slabs-neoforge-3.1.2",
+                     "filename":  "terrain_slabs-neoforge-3.1.2.jar",
+                     "md5":  "c827990714cd5052f0773bb562fbb613",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/terrain_slabs-neoforge-3.1.2.jar"
+                 },
+                 {
+                     "name":  "the-illusioner-1.3.0-1.21.1-neoforge",
+                     "filename":  "the-illusioner-1.3.0-1.21.1-neoforge.jar",
+                     "md5":  "02b1aa7883a3cea3439d6505dfc71c43",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/the-illusioner-1.3.0-1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "the_beyond-1.0.2",
+                     "filename":  "the_beyond-1.0.2.jar",
+                     "md5":  "e4d78580693c149e61cb834b6ff2e613",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/the_beyond-1.0.2.jar"
+                 },
+                 {
+                     "name":  "Trailmark-1.21.1-neoforge-1.26.12.2",
+                     "filename":  "Trailmark-1.21.1-neoforge-1.26.12.2.jar",
+                     "md5":  "f220c39877caff1971f5ac92931bf157",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Trailmark-1.21.1-neoforge-1.26.12.2.jar"
+                 },
+                 {
+                     "name":  "TreeChop-1.21.1-neoforge-0.19.3",
+                     "filename":  "TreeChop-1.21.1-neoforge-0.19.3.jar",
+                     "md5":  "c87da07af73f649d1fe4ec6ca6d5a3ea",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/TreeChop-1.21.1-neoforge-0.19.3.jar"
+                 },
+                 {
+                     "name":  "twilightforest-1.21.1-4.8.3345-universal",
+                     "filename":  "twilightforest-1.21.1-4.8.3345-universal.jar",
+                     "md5":  "c1e465c8b2855902368ff4679e1fc2e7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.0-2346/twilightforest-1.21.1-4.8.3345-universal.jar"
+                 },
+                 {
+                     "name":  "txnilib-2.0.0+1.21.1-neoforge",
+                     "filename":  "txnilib-2.0.0_1.21.1-neoforge.jar",
+                     "md5":  "cf69a060dd2fb9fb91880e26e8b73cd3",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/txnilib-2.0.0_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "villager-news-addon-port-1.0.5-1.21.1-es-latino",
+                     "filename":  "villager-news-addon-port-1.0.5-1.21.1-es-latino.jar",
+                     "md5":  "3bdcdebff8c15ebbb622f0a0d4ae5b3c",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/villager-news-addon-port-1.0.5-1.21.1-es-latino.jar"
+                 },
+                 {
+                     "name":  "villagertradingplus-neoforge-mc1.21.1-1.1.1",
+                     "filename":  "villagertradingplus-neoforge-mc1.21.1-1.1.1.jar",
+                     "md5":  "33cd13f7dedb829a2f32f6f75210235b",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/villagertradingplus-neoforge-mc1.21.1-1.1.1.jar"
+                 },
+                 {
+                     "name":  "voicechat-neoforge-1.21.1-2.6.27",
+                     "filename":  "voicechat-neoforge-1.21.1-2.6.27.jar",
+                     "md5":  "371c17cd4f2fd13edf2df50f26a18f0f",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/voicechat-neoforge-1.21.1-2.6.27.jar"
+                 },
+                 {
+                     "name":  "waterpressure-1.0.0",
+                     "filename":  "waterpressure-1.0.0.jar",
+                     "md5":  "95853fd09d637a4bb535bafc79ddf2a9",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.8.1-1355/waterpressure-1.0.0.jar"
+                 },
+                 {
+                     "name":  "worldweaver-21.0.34",
+                     "filename":  "worldweaver-21.0.34.jar",
+                     "md5":  "91f40aa8f14a143f1d6c4654b02c5b42",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/worldweaver-21.0.34.jar"
+                 },
+                 {
+                     "name":  "wunderlib-21.0.11",
+                     "filename":  "wunderlib-21.0.11.jar",
+                     "md5":  "8bc4e758e252a5f4fefade3a89f993d9",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/wunderlib-21.0.11.jar"
+                 },
+                 {
+                     "name":  "YungsApi-1.21.1-NeoForge-5.1.9",
+                     "filename":  "YungsApi-1.21.1-NeoForge-5.1.9.jar",
+                     "md5":  "efb56fb5799379b2b7ec9c7694e2ad62",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/YungsApi-1.21.1-NeoForge-5.1.9.jar"
+                 },
+                 {
+                     "name":  "Zeta-1.1-41",
+                     "filename":  "Zeta-1.1-41.jar",
+                     "md5":  "35b9ac9c8111cd35381c3719d6b354a7",
+                     "side":  "server",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Zeta-1.1-41.jar"
+                 },
+                 {
+                     "name":  "autohud-8.13+1.21.1-neoforge",
+                     "filename":  "autohud-8.13_1.21.1-neoforge.jar",
+                     "md5":  "167d151e5c0f6ba92a1b7ec1077f7f89",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/autohud-8.13_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "BadOptimizations-3.0.1-1.20.6-1.21.8",
+                     "filename":  "BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+                     "md5":  "5cba44a3354f8040b407393a4c1de2d9",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/BadOptimizations-3.0.1-1.20.6-1.21.8.jar"
+                 },
+                 {
+                     "name":  "Better-Sleep-Cinematic-Neoforge-1.21.1-1.0.0",
+                     "filename":  "Better-Sleep-Cinematic-Neoforge-1.21.1-1.0.0.jar",
+                     "md5":  "f6c96a696960d0bf09cd5ce569fa6a53",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Better-Sleep-Cinematic-Neoforge-1.21.1-1.0.0.jar"
+                 },
+                 {
+                     "name":  "chloride-NEOFORGE-mc1.21.1-v1.8.1",
+                     "filename":  "chloride-NEOFORGE-mc1.21.1-v1.8.1.jar",
+                     "md5":  "ed1cc4210fc6d0b992ec92aab2f309a2",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/chloride-NEOFORGE-mc1.21.1-v1.8.1.jar"
+                 },
+                 {
+                     "name":  "clientcrafting-1.21-1.8",
+                     "filename":  "clientcrafting-1.21-1.8.jar",
+                     "md5":  "bdb9d47cede24dcafebdabca6a30da2d",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/clientcrafting-1.21-1.8.jar"
+                 },
+                 {
+                     "name":  "Controlling-neoforge-1.21.1-19.0.7",
+                     "filename":  "Controlling-neoforge-1.21.1-19.0.7.jar",
+                     "md5":  "fa0663b3f137ff7e29eb77298fff3086",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Controlling-neoforge-1.21.1-19.0.7.jar"
+                 },
+                 {
+                     "name":  "createbetterfps-1.21.1-1.1.5",
+                     "filename":  "createbetterfps-1.21.1-1.1.5.jar",
+                     "md5":  "a5d06a3f86fb87ce6965abdd38837787",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/createbetterfps-1.21.1-1.1.5.jar"
+                 },
+                 {
+                     "name":  "dynamic-fps-3.11.4+minecraft-1.21.0-neoforge",
+                     "filename":  "dynamic-fps-3.11.4_minecraft-1.21.0-neoforge.jar",
+                     "md5":  "e5ef3e5d37eedad79cf44897229fd8f2",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/dynamic-fps-3.11.4_minecraft-1.21.0-neoforge.jar"
+                 },
+                 {
+                     "name":  "entityculling-neoforge-1.12.2-mc1.21.1",
+                     "filename":  "entityculling-neoforge-1.12.2-mc1.21.1.jar",
+                     "md5":  "41fbbaeaff69d6a870abda23041cdef2",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/entityculling-neoforge-1.12.2-mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "fusion-1.3.16-neoforge-mc1.21.1",
+                     "filename":  "fusion-1.3.16-neoforge-mc1.21.1.jar",
+                     "md5":  "2aff587e3c876b85e8d525f6f1832a76",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/fusion-1.3.16-neoforge-mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "ggtu_sable_compat-1.0.0",
+                     "filename":  "ggtu_sable_compat-1.0.0.jar",
+                     "md5":  "5b3b8b5bccbd28b8eb060c6411dc2553",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/ggtu_sable_compat-1.0.0.jar"
+                 },
+                 {
+                     "name":  "ggtu_texunit_fix-1.0.0",
+                     "filename":  "ggtu_texunit_fix-1.0.0.jar",
+                     "md5":  "33ae52e857450ccf859b7e898914ef59",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/ggtu_texunit_fix-1.0.0.jar"
+                 },
+                 {
+                     "name":  "gnetum-3.3.7",
+                     "filename":  "gnetum-3.3.7.jar",
+                     "md5":  "ba30372bb527b6ee43fd0761921a3860",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/gnetum-3.3.7.jar"
+                 },
+                 {
+                     "name":  "gpumemleakfix-1.21-1.8",
+                     "filename":  "gpumemleakfix-1.21-1.8.jar",
+                     "md5":  "96a47a7cff915294a949f73a5f2a8816",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.0.1-2210/gpumemleakfix-1.21-1.8.jar"
+                 },
+                 {
+                     "name":  "horizon-marcha-1.3.0",
+                     "filename":  "horizon-marcha-1.3.0.jar",
+                     "md5":  "b1956b5e4da5bbc46c453c584d1e3972",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/horizon-marcha-1.3.0.jar"
+                 },
+                 {
+                     "name":  "ImmediatelyFast-NeoForge-1.6.15+1.21.1",
+                     "filename":  "ImmediatelyFast-NeoForge-1.6.15_1.21.1.jar",
+                     "md5":  "246e7a78710e73e070118a671b1d2d87",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/ImmediatelyFast-NeoForge-1.6.15_1.21.1.jar"
+                 },
+                 {
+                     "name":  "iris-flywheel-compat-NeoForge-2.4.0",
+                     "filename":  "iris-flywheel-compat-NeoForge-2.4.0.jar",
+                     "md5":  "9d3b7b83bd5747f1825cecf3f80fba26",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.6.0-1841/iris-flywheel-compat-NeoForge-2.4.0.jar"
+                 },
+                 {
+                     "name":  "iris-neoforge-1.8.14-beta.1+mc1.21.1",
+                     "filename":  "iris-neoforge-1.8.14-beta.1_mc1.21.1.jar",
+                     "md5":  "6b68276a6718656ec476cfac69dfe013",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/iris-neoforge-1.8.14-beta.1_mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "juicychests-neoforge-mc1.21.1-0.2.1",
+                     "filename":  "juicychests-neoforge-mc1.21.1-0.2.1.jar",
+                     "md5":  "81ae1b45aa976ccca0f803be905a049b",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/juicychests-neoforge-mc1.21.1-0.2.1.jar"
+                 },
+                 {
+                     "name":  "neo-voxy-0.5.0-beta.2-mc1.21.1-neoforge",
+                     "filename":  "neo-voxy-0.5.0-beta.2-mc1.21.1-neoforge.jar",
+                     "md5":  "b2a9485727170f15d3f560683475fb42",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/neo-voxy-0.5.0-beta.2-mc1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "NeoForgeGGTU-1.2.3+mc1.21.1",
+                     "filename":  "NeoForgeGGTU-1.2.3_mc1.21.1.jar",
+                     "md5":  "7ad93fdce455a03916303061afcadbd5",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/NeoForgeGGTU-1.2.3_mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "reeses-sodium-options-neoforge-2.2.6+mc1.21.1",
+                     "filename":  "reeses-sodium-options-neoforge-2.2.6_mc1.21.1.jar",
+                     "md5":  "d4729a79f41a700889d09b56694cc47f",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/reeses-sodium-options-neoforge-2.2.6_mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "Resourcify (1.21.1-neoforge)-1.8.7",
+                     "filename":  "Resourcify_1.21.1-neoforge_-1.8.7.jar",
+                     "md5":  "24d2459d749f56aa4e4221f21f9d447a",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Resourcify_1.21.1-neoforge_-1.8.7.jar"
+                 },
+                 {
+                     "name":  "Searchables-neoforge-1.21.1-1.0.2",
+                     "filename":  "Searchables-neoforge-1.21.1-1.0.2.jar",
+                     "md5":  "0a0a8665bb4d77e3f8139750cb98d9e4",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v1.9.3-1553/Searchables-neoforge-1.21.1-1.0.2.jar"
+                 },
+                 {
+                     "name":  "ShoulderSurfing-NeoForge-1.21.1-5.3.1",
+                     "filename":  "ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar",
+                     "md5":  "98fe5b07f47dbf09c8371065097fb17c",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar"
+                 },
+                 {
+                     "name":  "sodium-neoforge-0.8.13+mc1.21.1",
+                     "filename":  "sodium-neoforge-0.8.13_mc1.21.1.jar",
+                     "md5":  "c2bc7287841c29e25ce553baae1700a0",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.5.9-1802/sodium-neoforge-0.8.13_mc1.21.1.jar"
+                 },
+                 {
+                     "name":  "sodiumfpscapfix-neoforge-1.21.1-1.0.37",
+                     "filename":  "sodiumfpscapfix-neoforge-1.21.1-1.0.37.jar",
+                     "md5":  "24999752a4f1d565db2bfabd5ff3bbe3",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/sodiumfpscapfix-neoforge-1.21.1-1.0.37.jar"
+                 },
+                 {
+                     "name":  "sodium_extras-2.0.0+1.21.1-neoforge",
+                     "filename":  "sodium_extras-2.0.0_1.21.1-neoforge.jar",
+                     "md5":  "c0bd3299eb42d08fe05226ddfa17da43",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/sodium_extras-2.0.0_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "sodium_leaf_culling-2.0.0+1.21.1-neoforge",
+                     "filename":  "sodium_leaf_culling-2.0.0_1.21.1-neoforge.jar",
+                     "md5":  "a4dcdb6b53f87db881f756e72d9b818e",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/sodium_leaf_culling-2.0.0_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "sodium_options_api-2.0.0+1.21.1-neoforge",
+                     "filename":  "sodium_options_api-2.0.0_1.21.1-neoforge.jar",
+                     "md5":  "8e373fb45fb46c162aa40e7b559fb8ea",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/sodium_options_api-2.0.0_1.21.1-neoforge.jar"
+                 },
+                 {
+                     "name":  "tools-on-my-back-1.1.5+1.21.1+neoforge",
+                     "filename":  "tools-on-my-back-1.1.5_1.21.1_neoforge.jar",
+                     "md5":  "2e46380da88bf5b7557b0465523e551e",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/tools-on-my-back-1.1.5_1.21.1_neoforge.jar"
+                 },
+                 {
+                     "name":  "TravelersTitles-1.21.1-NeoForge-5.1.3",
+                     "filename":  "TravelersTitles-1.21.1-NeoForge-5.1.3.jar",
+                     "md5":  "3de1311143641ac65cb2664ff8120329",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.3.0-2232/TravelersTitles-1.21.1-NeoForge-5.1.3.jar"
+                 },
+                 {
+                     "name":  "Voxy World Gen V2-neoforge-1.21.1-2.4.2",
+                     "filename":  "Voxy_World_Gen_V2-neoforge-1.21.1-2.4.2.jar",
+                     "md5":  "405b577d872475552f6bded660ba5cd0",
+                     "side":  "client",
+                     "url":  "https://github.com/leaboga/nebula-modpack/releases/download/v2.7.4-2302/Voxy_World_Gen_V2-neoforge-1.21.1-2.4.2.jar"
+                 }
+             ]
+}
